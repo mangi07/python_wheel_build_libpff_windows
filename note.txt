@@ -1,0 +1,4 @@
+This repo managed within Cygwin environment.
+
+Removed artifacts from GitHub repo.
+
